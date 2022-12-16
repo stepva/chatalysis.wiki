@@ -17,3 +17,6 @@
 * change tk widgets to `ttk`
 * decide on a ttk theme to use 
 * remove hardcoded values
+
+## 4. New sources
+* start with WhatsApp
