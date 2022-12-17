@@ -2,8 +2,7 @@
 
 ## 1. Solve distribution
 * merge [#46](https://github.com/stepva/chatalysis/pull/46)
-* create distribution packages for different OSs
-* update README
+    * some issues occured - postponed to later
 * discuss website design
 
 ## 2. Minor refactor
