@@ -7,7 +7,6 @@
   * discuessed - will create a Figma soon
 
 ## 2. Minor refactor
-* change `None | Type` to `Optional[Type]`
 * unify `SourceType` a `source.__name__`
 * solve duplicate code in `_process_messages`
 * remove CLI
