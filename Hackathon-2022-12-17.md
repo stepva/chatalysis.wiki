@@ -11,6 +11,7 @@
 * solve duplicate code in `_process_messages`
 * create UI abstract class and make CLI inherit from this class or remove CLI altogether
 * revise attribute and method visibility in classes
+* template refactor
 
 ## 3. GUI redesign
 * change tk widgets to `ttk`
