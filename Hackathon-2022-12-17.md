@@ -10,7 +10,8 @@
 * change `None | Type` to `Optional[Type]`
 * unify `SourceType` a `source.__name__`
 * solve duplicate code in `_process_messages`
-* create UI abstract class and make CLI inherit from this class or remove CLI altogether
+* remove CLI
+  * done in [#94](https://github.com/stepva/chatalysis/pull/94)
 * revise attribute and method visibility in classes
 * template refactor
 
