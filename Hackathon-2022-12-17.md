@@ -2,8 +2,9 @@
 
 ## 1. Solve distribution
 * merge [#46](https://github.com/stepva/chatalysis/pull/46)
-    * some issues occured - postponed to later
+  * some issues occured - postponed to later
 * discuss website design
+  * discuessed - will create a Figma soon
 
 ## 2. Minor refactor
 * change `None | Type` to `Optional[Type]`
